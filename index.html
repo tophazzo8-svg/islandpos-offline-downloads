@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IslandPOS Offline: public pilot download</title>
+<meta name="description" content="Download IslandPOS Offline 1.1.0, a public pilot of the offline point-of-sale app for Android tablets. Not ready for live use.">
+<style>
+  :root { --bg:#f2f2f2; --text:#201e1d; --muted:#5d5955; --line:#d5d2cf; --accent:#0f4c5c; --on-accent:#ffffff; --warn-bg:#f4b400; --warn-text:#201e1d; --panel:#ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161514; --text:#eeebe8; --muted:#b4aea8; --line:#3a3735; --accent:#7fc8da; --on-accent:#0b2a33; --panel:#201e1d; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:680px; margin:0 auto; padding:28px 20px 56px; }
+  h1 { font-size:2rem; line-height:1.15; margin:0 0 8px; }
+  h2 { font-size:0.8rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--muted); border-top:2px solid var(--line); padding-top:20px; margin:32px 0 12px; }
+  .warn { background:var(--warn-bg); color:var(--warn-text); padding:12px 14px; font-weight:700; margin:16px 0; }
+  .button { display:block; text-align:center; background:var(--accent); color:var(--on-accent); padding:16px; font-weight:800; letter-spacing:0.04em; text-decoration:none; margin:18px 0 8px; }
+  .small { color:var(--muted); font-size:0.9rem; }
+  code { display:block; background:var(--panel); border:1px solid var(--line); padding:10px 12px; overflow-wrap:anywhere; font-size:0.85rem; margin:4px 0 14px; }
+  a { color:var(--accent); }
+  li { margin:6px 0; }
+  img { display:block; width:220px; height:220px; background:#fff; border:1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+  <h1>IslandPOS Offline</h1>
+  <p>A point-of-sale app for bars and restaurants. It runs on Android tablets with no internet.</p>
+
+  <div class="warn">Public pilot, version 1.1.0. Not ready for live use. Keep your normal way of taking sales while you test it.</div>
+
+  <p><strong>Installing the app is free to do. Using it for your business needs a licence from IslandPOS.</strong> There is no free trial and nothing is activated automatically. A new business shows <em>Awaiting activation</em> until a licence is imported.</p>
+
+  <a class="button" href="https://github.com/tophazzo8-svg/islandpos-offline-downloads/releases/download/offline-v1.1.0-pilot/islandpos-offline-1.1.0-pilot.apk">DOWNLOAD THE ANDROID APP (APK, 11 MB)</a>
+  <p class="small">Android 7 or newer. Read the <a href="https://github.com/tophazzo8-svg/islandpos-offline-downloads/blob/main/docs/INSTALL_ON_TABLET.md">installation instructions</a> first.</p>
+
+  <h2>Check the file before installing</h2>
+  <p>SHA-256 of <strong>islandpos-offline-1.1.0-pilot.apk</strong>:</p>
+  <code>24cd1768b83b6bbb50a976d7dc729c1bafe8543a153c19b168dabe83881da387</code>
+  <p>Android signing certificate (SHA-256):</p>
+  <code>b857c42c858f1c253e35338cdb714ba9ac55af02a29361146d100db341e2bb9f</code>
+  <p class="small">If the file's SHA-256 is different, delete it and do not install it. App ID: com.islandpos.offline.</p>
+
+  <h2>Documents</h2>
+  <ul>
+    <li><a href="https://github.com/tophazzo8-svg/islandpos-offline-downloads/blob/main/docs/INSTALL_ON_TABLET.md">Installation and activation instructions</a></li>
+    <li><a href="https://github.com/tophazzo8-svg/islandpos-offline-downloads/blob/main/docs/RELEASE_NOTES.md">Release notes</a></li>
+    <li><a href="https://github.com/tophazzo8-svg/islandpos-offline-downloads/blob/main/docs/PHYSICAL_TEST_CHECKLIST.md">Physical testing checklist</a></li>
+    <li><a href="https://github.com/tophazzo8-svg/islandpos-offline-downloads/blob/main/docs/KNOWN_LIMITATIONS.md">Known limitations</a></li>
+    <li><a href="https://github.com/tophazzo8-svg/islandpos-offline-downloads/releases/tag/offline-v1.1.0-pilot">Release page with all files</a></li>
+  </ul>
+
+  <h2>Not yet tested</h2>
+  <p>This pilot has been tested on Android emulators and with automated tests only. These still have to be tested before live use:</p>
+  <ul>
+    <li>Physical tablets</li>
+    <li>Bluetooth receipt printing</li>
+    <li>Venue Wi-Fi</li>
+    <li>Customer phones</li>
+    <li>Migration from the online IslandPOS</li>
+    <li>A controlled test shift</li>
+  </ul>
+
+  <h2>Open this page on a tablet</h2>
+  <img src="download-qr.png" alt="QR code for this download page">
+</main>
+</body>
+</html>
